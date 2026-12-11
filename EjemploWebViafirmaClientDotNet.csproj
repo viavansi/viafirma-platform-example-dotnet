@@ -643,22 +643,6 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="app.config" />
-    <None Include="fonts\vegur-bold-webfont.eot" />
-    <None Include="fonts\vegur-bold-webfont.svg" />
-    <None Include="fonts\vegur-bold-webfont.ttf" />
-    <None Include="fonts\vegur-bold-webfont.woff" />
-    <None Include="fonts\vegur-light-webfont.eot" />
-    <None Include="fonts\vegur-light-webfont.svg" />
-    <None Include="fonts\vegur-light-webfont.ttf" />
-    <None Include="fonts\vegur-light-webfont.woff" />
-    <None Include="fonts\vegur-medium-webfont.eot" />
-    <None Include="fonts\vegur-medium-webfont.svg" />
-    <None Include="fonts\vegur-medium-webfont.ttf" />
-    <None Include="fonts\vegur-medium-webfont.woff" />
-    <None Include="fonts\vegur-regular-webfont.eot" />
-    <None Include="fonts\vegur-regular-webfont.svg" />
-    <None Include="fonts\vegur-regular-webfont.ttf" />
-    <None Include="fonts\vegur-regular-webfont.woff" />
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
